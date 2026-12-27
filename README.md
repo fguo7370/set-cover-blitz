@@ -1,5 +1,7 @@
 # Set Cover Blitz
 
+[![make.fun bounty](https://make.fun/badge/u-bryanphan-set-cover-blitz-minimum-subsets-in-least-bce0e499.svg)](https://make.fun/bounty/u-bryanphan-set-cover-blitz-minimum-subsets-in-least-bce0e499) [![rank](https://make.fun/badge/u-bryanphan-set-cover-blitz-minimum-subsets-in-least-bce0e499/fguo7370/set-cover-blitz/rank.svg)](https://make.fun/bounty/u-bryanphan-set-cover-blitz-minimum-subsets-in-least-bce0e499) [![reward](https://make.fun/badge/u-bryanphan-set-cover-blitz-minimum-subsets-in-least-bce0e499/fguo7370/set-cover-blitz/reward.svg)](https://make.fun/bounty/u-bryanphan-set-cover-blitz-minimum-subsets-in-least-bce0e499)
+
 An exact minimum set cover solver. Given a universe of elements and a collection of subsets, it finds the smallest number of subsets whose union covers the whole universe — or reports `-1` when no cover exists. The solver in `main.py` uses branch-and-bound search with reductions and lower bounds, so the answer it returns is provably optimal, not a greedy approximation.
 
 ## Running
